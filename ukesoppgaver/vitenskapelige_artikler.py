@@ -41,9 +41,10 @@ def Strongly_connected_comps(G):
 def forenkle(components, G):
     E, V = G
     Vk = []
-    Ek = {}, #(u, v)
+    Ek = {} #(u, v)
     while components:
         c = components.pop()
+            
         while c:
             u = c.pop()
             Vk.add(u)
