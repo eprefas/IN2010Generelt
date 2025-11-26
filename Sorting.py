@@ -113,7 +113,7 @@ def bucketsort(A, N):
     #Fyller opp bøttene, vil nå bli sortert
     for i in range(len(A)):
         k = A[i]
-        B[k].append(A[i])
+        B[k].append(k)
     
     #Overskriver elementer i A slik at det blir sortert 
     j = 0
@@ -146,18 +146,10 @@ def bucketsort_digit(A, N, i):
 
 def radixsort(A, N, d):
     #d er antall siffre i største tall, kan finne det, men bedre å vite fra før eller ta som argument
-    for i in range(d):
+    for i in range(0, d):
         A = bucketsort_digit(A, N, i)
     return A
 
-#Dette er orginal pesudokode, men fungerer ikke fordi i-te elementet blir ikke behandlet eller formidlet
-#til original bucketsort     
-def radixsort_pesu(A, N, d):
-    i = d-1
-    while i >= 0:
-        A = bucketsort(A, N) #etter i-te elementet
-        i -= 1
-    return A
 
 '''
 Radix
