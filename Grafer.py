@@ -9,6 +9,8 @@ def bfs(G, s): #kan også ta med visited som argument, hvis man skal gjøre det 
     #Kø first inn first out
     queue = deque()
     queue.append(s)
+    parents = dict()
+    parents[s] = None
     while queue:
         #popper de som er først i køen
         u = queue.popleft()
@@ -19,6 +21,8 @@ def bfs(G, s): #kan også ta med visited som argument, hvis man skal gjøre det 
             if v not in visited:
                 visited.add(v)
                 queue.append(v)
+                parents[u] = v
+    return parents
 
 #Kjøretid er O(V+E)
 def bfs_full(G):

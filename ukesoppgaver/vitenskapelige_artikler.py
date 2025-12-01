@@ -1,9 +1,11 @@
 # Gi en algoritme som finner alle forskningsprosjekter i grafen.
 # Algoritmen skal ta G som input, og returnere en liste med forskningsprosjekter som output.
 
-from IN2010Generelt.TopSort import topological_sort
+
 from Grafer import DFS_visit
 
+def topological_sort(G):
+        pass
 
 def ReverseGraph(G):
     V, E = G
