@@ -106,6 +106,7 @@ allerede er sortert, burde randomize valg av pivot da blir verste kjøre tid mye
 Quicksort er in-place, men ikke stabil
 '''
 
+#BEDRE Å GJØRE MED DICT
 def bucketsort(A, N):
     #Oppretter et antall bøtter basert på strukturen i A
     B = [[] for _ in range(N)]

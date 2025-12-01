@@ -25,7 +25,7 @@ def huffman(C):
         v1 = heappop(queue)
         v2 = heappop(queue)
         f = v1.freq + v2.freq
-        heappush(queue, Node(None, f, v1, v2)) 
+        heappush(queue, Node(f, None, v1, v2)) 
 
     #returnerer rooten til treet 
     return heappop(queue)
