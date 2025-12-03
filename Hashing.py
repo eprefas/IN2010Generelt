@@ -41,9 +41,12 @@ def Oppsalg(A, key, N):
     if bucket == None:
         return None
     
-    for keyi, v in bucket:
-        if keyi == key:
+    for j in range(len(bucket)):
+        keyj, v = bucket[j]
+        if keyj == key:
             return v
+    
+    return None
     
 def Sletting(A, key, N):
     i = hash(key, N)

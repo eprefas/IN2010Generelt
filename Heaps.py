@@ -19,16 +19,18 @@ def rightchild(i):
 
 ##Kjøretid er O(log(n))
 def fjern_minste(A):
-    lengde = len(A)-1
+    n = len(A)-1
     #Setter x til minste element, først i heap
     x = A[0]
     #Flytter siste element øverst i treet og oppdaterer
-    A[0] = A[lengde]
+    A[0] = A[n]
+    A[n] = None
+    n = n - 1
     i = 0
-    while leftchild(i) <= lengde:
+    while leftchild(i) <= n:
         j = leftchild(i)
         #Endrer j til høyrebarn hvis det er mindre enn venstre
-        if rightchild(i) <= lengde and A[rightchild(i)] < A[j]:
+        if rightchild(i) <= n and A[rightchild(i)] < A[j]:
             j = rightchild(i)
         #Sjekker at parent er mindre eller lik minste barn, hvis så så er algoritmen ferdig
         if A[i] <= A[j]: 
