@@ -15,12 +15,12 @@ også få index out of bounds error
 
 def mergesort(A):
     if len(A) < 2:
-        return
+        return A
     
-    mid = len(A)//2
+    mid = len(A)//2 #i
     #Inkluderer midt i venstre ikke høyre
-    left = A[:mid]
-    right = A[mid:]
+    left = A[:mid] #0 .. i-1
+    right = A[mid:] #i .. n-1
 
     #splitter ned til bare et element 
     mergesort(left)

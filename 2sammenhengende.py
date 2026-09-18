@@ -3,7 +3,7 @@
 def DFS_topsort(G):
     V, _ = G
     stack = list()
-    visited = set() 
+    visited = set()
     for u in V:
         if u not in visited:
             DFS_visit(G, u, visited, stack)
