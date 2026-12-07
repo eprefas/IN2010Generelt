@@ -1,0 +1,36 @@
+Kompleksitet
+Kompleksiteten til en algoritme er hvor mange steg den bruker, og hvor fort antallet vokser 
+med størrelsen på input. Det uttrykkes med O-notasjon, som ser bort fra konstanter og bare ser på det 
+leddet som vokser raskest. Kompleksiteten til et problem er derimot kompleksiteten til den mest effektive 
+algoritmen som kan løse det. For å vise den må du også bevise at det ikke finnes noen raskere algoritme, 
+og det er mye vanskeligere.
+
+Avgjørelsesproblemer
+Et avgjørelsesproblem er et problem der svaret bare er JA eller NEI. Et eksempel er "Har dette Sudoku-brettet en 
+løsning?". Kompleksitetsteori jobber med slike problemer fordi de er enklere å formalisere. 
+Et problem med rikere output, for eksempel "finn løsningen", er minst like vanskelig som avgjørelsesproblemet som 
+hører til.
+
+P
+Et problem er i P hvis det kan løses i polynomiell tid, altså O(nᵏ) for en konstant k. Slike problemer regnes 
+som håndterbare, og alt vi ellers har sett i kurset, som sortering, korteste stier og MST, ligger i P.
+
+Verifisering og NP
+Hvis svaret er JA, kan du ofte bevise det med et sertifikat. For Sudoku er sertifikatet et ferdig utfylt brett. 
+Å sjekke at brettet følger reglene går raskt, i polynomiell tid, selv om det kan være svært vanskelig å finne 
+brettet.
+
+Et problem er i NP hvis et JA-svar kan verifiseres i polynomiell tid. Alle problemer i P er også i NP, for kan du 
+løse problemet raskt, kan du også sjekke et svar raskt.
+
+NP-hardt og NP-komplett
+NP-hardt: problemet er minst like vanskelig som alle problemer i NP. Det vises med en reduksjon: 
+du oversetter et kjent NP-hardt problem, for eksempel SAT, til ditt problem i polynomiell tid.
+NP-komplett: problemet er både i NP og NP-hardt.
+
+Ingen vet om P = NP. Finner noen en polynomiell algoritme for ett eneste NP-komplett problem, kan alle de andre løses med den, og da er P = NP. Dette er et av de største uløste problemene i informatikk.
+
+Uløselige problemer
+Noen problemer kan ikke løses i det hele tatt, uansett hvor mye tid man har. Det mest kjente er stoppeproblemet: 
+gitt en algoritme A og input x, vil A terminere på x? Det kan bevises med motsigelse at ingen algoritme klarer 
+å avgjøre dette for alle tilfeller (Church og Turing, 1936)

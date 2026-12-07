@@ -30,11 +30,12 @@ def huffman(C):
     return heappop(queue)
 
 # Pensum har endret seg litt huffman algortimen ser litt anerledes ut 
-
 class NodeNew:
     def __init__(self, freq, symbol):
         self._freq = freq
         self._symbol = symbol
+        self._left = None
+        self._right = None
 
 def Huffman(C):
     Q = []
@@ -48,7 +49,8 @@ def Huffman(C):
         v.left = v1
         v.right = v2
         heappush(Q, v)
-    return heappush(Q)
+    
+    return heappop(Q)
 
 def Decode(v, code):
     for b in code:

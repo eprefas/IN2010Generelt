@@ -23,3 +23,4 @@ def topological_sort(graph):
     return output
 
 
+#/Claude; autocompact auto all
